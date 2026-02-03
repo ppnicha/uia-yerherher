@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือเตรียมรับมือแผ่นดินไหว | Earthquake Preparedness Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Kanit', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { 
+            background: linear-gradient(135deg, #7f1d1d 0%, #ef4444 100%); 
+            background-attachment: fixed;
+        }
+        /* เอฟเฟกต์ปุ่มสั่นเบาๆ เรียกร้องความสนใจ */
+        @keyframes pulse-custom {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .btn-animate { animation: pulse-custom 2s infinite; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 overflow-x-hidden">
+
+    <header class="hero-gradient min-h-screen flex items-center justify-center text-white px-4 text-center shadow-xl relative">
+        <div class="max-w-4xl mx-auto" data-aos="zoom-out" data-aos-duration="1500">
+            <h1 class="text-5xl md:text-8xl font-bold mb-6 tracking-tight">เตรียมพร้อม<br>รับมือแผ่นดินไหว</h1>
+            <p class="text-xl md:text-3xl opacity-90 leading-relaxed mb-10 font-light">
+                "ภัยธรรมชาติคาดการณ์ไม่ได้ แต่ความปลอดภัยสร้างได้ด้วยการเตรียมตัว"
+            </p>
+            <div class="mt-10">
+                <a href="#start" class="btn-animate bg-white text-red-600 px-10 py-4 rounded-full font-bold text-xl hover:bg-red-50 transition-all duration-300 shadow-2xl inline-block border-2 border-transparent hover:border-white hover:text-red-700">
+                    เริ่มต้นเรียนรู้
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 animate-bounce text-white opacity-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </header>
+
+    <main id="start" class="max-w-6xl mx-auto px-4 py-20">
+        
+        <section class="mb-32">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 border-b-8 border-red-500 inline-block pb-4 italic">ทำไมเราต้องเตรียมพร้อม?</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-4 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-red-600 rounded-2xl flex items-center justify-center mb-8 text-white shadow-lg rotate-3">
+                        <span class="text-2xl font-bold">01</span>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-4 text-red-600">ลดการสูญเสียชีวิต</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed italic text-sm">แผ่นดินไหวเกิดขึ้นฉับพลัน การรู้วิธี "หมอบ ป้อง เกาะ" จะช่วยลดโอกาสบาดเจ็บจากสิ่งของหล่นทับได้มหาศาล</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-4 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-red-600 rounded-2xl flex items-center justify-center mb-8 text-white shadow-lg -rotate-3">
+                        <span class="text-2xl font-bold">02</span>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-4 text-red-600">พึ่งพาตนเองได้ในยามวิกฤต</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">ในวิกฤต 72 ชั่วโมงแรก ความช่วยเหลืออาจยังมาไม่ถึง คุณคือฮีโร่ของตัวเอง</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-4 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-red-600 rounded-2xl flex items-center justify-center mb-8 text-white shadow-lg rotate-3">
+                        <span class="text-2xl font-bold">03</span>
+                    </div>
+                    <h3 class="font-bold text-2xl mb-4 text-red-600">คุมสติให้อยู่</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed italic text-sm">"การซักซ้อมแผนอพยพจะช่วยให้สมองสั่งการได้อย่างมีสติเมื่อถึงเวลาจริง แทนที่จะวิ่งออกไปด้วยความตกใจ</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-32">
+            <h2 class="text-4xl font-bold mb-16 text-center text-gray-800" data-aos="zoom-in">วิธีการเตรียมรับมือ (3 ขั้นตอนหลัก)</h2>
+            <div class="space-y-10">
+                <div class="flex flex-col md:flex-row bg-blue-600 text-white rounded-[2rem] overflow-hidden shadow-2xl transition-transform hover:scale-[1.02]" data-aos="fade-right">
+                    <div class="p-12 md:w-1/3 flex flex-col justify-center bg-blue-700">
+                        <span class="text-6xl font-black opacity-30 mb-2">BEFORE</span>
+                        <h3 class="text-3xl font-bold">ก่อนเกิดเหตุ</h3><br><span class="text-sm font-normal">(การเตรียมตัว)</span>
+                    </div>
+                    <div class="p-12 md:w-2/3 text-lg">
+                        <ul class="space-y-4 list-none">
+                            <li class="flex items-center"><span class="mr-3">✅</span> ยึดเฟอร์นิเจอร์หนักเข้ากับผนังให้แน่น</li>
+                            <li class="flex items-center"><span class="mr-3">✅</span> ซักซ้อมจุดนัดพบในที่โล่งแจ้ง</li>
+                            <li class="flex items-center"><span class="mr-3">✅</span> เตรียมกระเป๋ายังชีพในจุดที่หยิบง่ายที่สุด</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row bg-yellow-500 text-white rounded-[2rem] overflow-hidden shadow-2xl transition-transform hover:scale-[1.02]" data-aos="fade-left">
+                    <div class="p-12 md:w-1/3 flex flex-col justify-center bg-yellow-600">
+                        <span class="text-6xl font-black opacity-30 mb-2">DURING</span>
+                        <h3 class="text-3xl font-bold">ขณะเกิดเหตุ</h3><br><span class="text-sm font-normal">(การปฏิบัติ)</span>
+                    </div>
+                    <div class="p-12 md:w-2/3 text-lg">
+                        <p class="font-black text-2xl mb-6 underline">จดจำ: หมอบ - ป้อง - เกาะ - ห้าม</p>
+                        <ul class="space-y-4 list-none">
+                            <li class="flex items-center"><span class="mr-3">🛡️</span> หมอบใต้โต๊ะที่แข็งแรงที่สุด</li>
+                            <li class="flex items-center"><span class="mr-3">🛡️</span> ป้องกันศีรษะและลำคอด้วยแขน</li>
+                            <li class="flex items-center"><span class="mr-3">🛡️</span> ขาโต๊ะไว้จนกว่าการสั่นสะเทือนจะหยุด</li>
+                            <li class="flex items-center"><span class="mr-3">🛡️</span> ห้ามใช้ลิฟต์และอยู่ห่างหน้าต่างกระจก</li>
+                        </ul>
+                    </div>
+                </div>
+            </div><br><br>
+
+            <div class="flex flex-col md:flex-row bg-green-600 text-white rounded-[2rem] overflow-hidden shadow-2xl transition-transform hover:scale-[1.02]" data-aos="fade-right">
+                <div class="p-12 md:w-1/3 flex flex-col justify-center bg-green-700">
+                    <span class="text-6xl font-black opacity-30 mb-2">AFTER</span>
+                    <h3 class="text-3xl font-bold">หลังเกิดเหตุ</h3><br><span class="text-sm font-normal">(การฟื้นฟูและเฝ้าระวัง)</span>
+                </div>
+                <div class="p-12 md:w-2/3 text-lg">
+                    <ul class="space-y-4 list-none">
+                        <li class="flex items-center"><span class="mr-3">🩹</span> เช็คอาการบาดเจ็บของตนเองและคนรอบข้าง</li>
+                        <li class="flex items-center"><span class="mr-3">⚠️</span> ระวังอาฟเตอร์ช็อก (Aftershock) ที่อาจตามมา</li>
+                        <li class="flex items-center"><span class="mr-3">🔥</span> ตรวจสอบกลิ่นแก๊สรั่วและปิดวาล์วแก๊สทันที</li>
+                        <li class="flex items-center"><span class="mr-3">📻</span> ติดตามข่าวสารจากทางราชการผ่านวิทยุ/มือถือ</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="mb-32 bg-gray-900 p-12 md:p-20 rounded-[3rem] text-white shadow-2xl" data-aos="flip-up">
+            <h2 class="text-4xl font-bold mb-4 text-center text-orange-400">🎒 Survival Kit</h2>
+            <p class="text-center text-gray-400 mb-16 text-xl">"ของจำเป็นที่ต้องหยิบออกจากบ้านได้ทันที"</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">💧</div>
+                    <p class="font-bold text-xl">น้ำดื่ม</p>
+                    <p class="text-sm text-gray-500 mt-2">คนละอย่างน้อย 3 ลิตร/วัน</p>
+                </div>
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">🥫</div>
+                    <p class="font-bold text-xl">อาหารแห้ง</p>
+                    <p class="text-sm text-gray-500 mt-2">เก็บได้นาน ไม่ต้องปรุง</p>
+                </div>
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">🔦</div>
+                    <p class="font-bold text-xl">ไฟฉาย</p>
+                    <p class="text-sm text-gray-500 mt-2">พร้อมถ่านสำรอง</p>
+                </div>
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">💊</div>
+                    <p class="font-bold text-xl">ยาสามัญ</p>
+                    <p class="text-sm text-gray-500 mt-2">และยาประจำตัว</p>
+                </div>
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">😙</div>
+                    <p class="font-bold text-xl">นกหวีด</p>
+                    <p class="text-sm text-gray-500 mt-2">เพื่อส่งสัญญาณ</p>
+                </div>
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">🧥</div>
+                    <p class="font-bold text-xl">เสื้อผ้าสำรอง</p>
+                    <p class="text-sm text-gray-500 mt-2">ผ้าห่มหรือเสื้อกันหนาว</p>
+                </div>
+                 <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">📑</div>
+                    <p class="font-bold text-xl">เอกสารสำคัญ</p>
+                    <p class="text-sm text-gray-500 mt-2">ใส่ซองกันน้ำให้เรียบร้อย</p>
+                </div>
+                <div class="group cursor-default">
+                    <div class="text-6xl mb-4 group-hover:scale-125 transition-transform">🔋</div>
+                    <p class="font-bold text-xl">Power Bank</p>
+                    <p class="text-sm text-gray-500 mt-2">พร้อมสายชาร์จ</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-10 text-center uppercase tracking-widest">📞สายด่วนนาทีชีวิต</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-white p-6 rounded-2xl flex justify-between items-center shadow hover:bg-red-50 transition border-l-8 border-red-600 cursor-pointer">
+                    <span class="font-bold">กรมป้องกันฯ (ปภ.)</span>
+                    <span class="text-3xl font-black text-red-600 leading-none">1784</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl flex justify-between items-center shadow hover:bg-red-50 transition border-l-8 border-red-600 cursor-pointer">
+                    <span class="font-bold">เหตุฉุกเฉิน (กู้ชีพ)</span>
+                    <span class="text-3xl font-black text-red-600 leading-none">1669</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl flex justify-between items-center shadow hover:bg-red-50 transition border-l-8 border-red-600 cursor-pointer">
+                    <span class="font-bold">เหตุด่วนเหตุร้าย (ตำรวจ)</span>
+                    <span class="text-3xl font-black text-red-600 leading-none">191</span>
+                </div>
+                 <div class="bg-white p-6 rounded-2xl flex justify-between items-center shadow hover:bg-red-50 transition border-l-8 border-red-600 cursor-pointer">
+                    <span class="font-bold">ศูนย์เตือนภัยพิบัติแห่งชาติ</span>
+                    <span class="text-3xl font-black text-red-600 leading-none">192</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-950 text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h4 class="font-bold text-2xl mb-4">Earthquake Preparedness</h4>
+            <p class="text-gray-500 italic mb-8">"คนฉลาดเตรียมตัวก่อนภัยมา คนประมาทรอภาวนาตอนภัยถึง"</p>
+            <div class="text-xs text-gray-700 border-t border-gray-900 pt-8">
+                © 2026 จัดทำเพื่อการเตรียมตัวรับมือภัยพิบัติ
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
